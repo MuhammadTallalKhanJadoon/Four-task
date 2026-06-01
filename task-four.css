@@ -3,17 +3,17 @@ body{
     padding: 0;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
- .menu-popup{
+.menu-popup{
       
         background-color: rgba(0,0,0, 0.5);
         container-type: inline-size;
         position: absolute;
         z-index: 1;
         width: 100vw;
-        height: 1000vh;
+        height: 100vh;
         display: none;
       }
-      aside{
+aside{
        height: 100vh;
        overflow-y: scroll;
         width: 45%;
@@ -23,7 +23,7 @@ body{
        
      
       }
-      aside ul{
+aside ul{
         display: flex;
         flex-direction: column;
         justify-content: start;
@@ -32,7 +32,7 @@ body{
         padding: 0;
   
       }
-      aside ul li{
+aside ul li{
        
         margin: 2cqw;
         display: flex;
@@ -40,12 +40,12 @@ body{
          padding: 2cqw;
       
       }
-      aside ul li:hover{
+aside ul li:hover{
         background-color:gray;
        
 
     }
-      aside ul li a{
+aside ul li a{
           
    text-transform: uppercase;
     font-weight: 500;
@@ -649,6 +649,8 @@ width: 18.5%;
 position:relative;
 width:89cqw;
 height:24cqw;
+padding-right: 4cqw;
+padding-bottom: 1cqw;
 display:block;
 margin-bottom:7cqw;
 color:white;
@@ -815,6 +817,7 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
    
 
 }
+
 @media(max-width:1200px){
 .clom-two h1{
     
@@ -879,11 +882,41 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
     box-sizing: border-box;
 }
 .clom-three{
+  display: flex;
     padding-top: 15cqw;
-    width: 30%;
+    width: 100%;
     box-sizing: border-box;
 }
-    
+.card-section{
+    width: 30%;
+}
+.image-folo{
+    gap: 1em;
+    width: 70%;
+    display: flex;
+  
+    align-items: center;
+    flex-direction: column;
+   
+}
+.two-logo-image{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+}
+ 
+.logo-image{
+    width: 35%;
+}
+.folo{
+  
+    width:55%;
+}
+.icon{
+    width: 50%;
+}
 }
 @media(max-width:768px){
 
@@ -965,20 +998,56 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
  }
  .card{
    padding: 5cqw;
-    width: 50%;
+    width: 100%;
     box-shadow: 0px 0px 5px 1px black;
  }
 
 .folo {
     width: 40%;
 }
+.folo h1{
+    font-size: 15cqw;
+}
 .icon{
-    gap: 15%;
+    gap: 10%;
 }
 .icon  img{
     width: 100%;
 }
+.gray-button{
+width:67cqw;
+height:13cqw;
 
+
+}
+.btn-top p {
+  
+    font-size: 8cqw;
+}
+.btn-buttom p {
+ 
+    font-size: 5cqw;
+}
+.gray-button::before {
+  
+    width: 4cqw;
+    height: 14cqw;
+ 
+}
+.clom-one h1 {
+   
+    font-size: 5.5cqw;
+   
+}
+    .two-logo-image {
+        width: 120%;
+       
+       flex-direction: column;
+    }
+ 
+      .image-folo {
+       padding-left: 12.3cqw;
+    }
 }
 
 @media(max-width:576px){
@@ -1003,6 +1072,7 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
     width: 50%;
    
 }
+
 .clom-two h1{
     
     margin-top:  0;
@@ -1027,4 +1097,8 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
 .icon  img{
     width: 30%;
 }
+aside{
+overflow: scroll;
+}
+
 }
